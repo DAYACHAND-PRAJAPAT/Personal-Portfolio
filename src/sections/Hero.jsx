@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react'
 import styles from './Hero.module.css'
 
-const roles = ['Machine Learning Models', 'Data Analysis Dashboards', 'MLOps Pipelines', 'RAG Systems', 'Agentic AI Solutions']
+const roles = ['ML Engineer', 'Data Analyst', 'MLOps Engineer', 'LLM / RAG Engineer']
 
 function TypeWriter({ words }) {
   const [text, setText] = useState('')
